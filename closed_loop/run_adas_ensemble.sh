@@ -24,4 +24,4 @@ python3 main.py \
     --brake-distance 7.0 \
     --lane-width 3.5 \
     --max-speed 30.0 \
-    $1
+    "$@"
