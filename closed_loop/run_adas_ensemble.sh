@@ -29,7 +29,8 @@ fi
 cd "$SCRIPT_DIR"
 
 python3 main.py \
-    --mode ensemble \
+    --perception_mode ensemble \
+    --running_mode evaluate_distance_model \
     --host localhost \
     --port 2000 \
     --log-level INFO \
