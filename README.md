@@ -5,7 +5,7 @@
 [![Status](https://img.shields.io/badge/Status-Active-brightgreen)](https://github.com/AhmedAbbas01/CARLA2Real-ADAS)
 [![CARLA-UE5](https://img.shields.io/badge/Simulator-CARLA__UE5-blue)](https://carla-ue5.readthedocs.io/en/latest/)
 [![Dataset](https://img.shields.io/badge/Kaggle-Dataset-cyan?logo=kaggle)](https://www.kaggle.com/datasets/ahmedabbas0101/carla2real-adas)
-[![Paper](https://img.shields.io/badge/CARLA2Real-ADAS-Paper?logo=overleaf)](https://www.overleaf.com/project/6a33bf0a6f60235b4edfefdd)
+[![Paper](https://img.shields.io/badge/IEEEXplore-blue?logo=ieee)](https://ieeexplore.ieee.org/document/11817534/)
 [![Stefanos](https://img.shields.io/badge/BasedOn-CARLA2Real-lightgrey?logo=github)](https://github.com/stefanos50/CARLA2Real/tree/main)
 
 **Authors:** Ahmed M. Abbas, Mohamed Adel<br>
