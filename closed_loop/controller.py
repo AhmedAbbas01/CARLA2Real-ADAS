@@ -225,6 +225,20 @@ class ADASController:
         Annotates the frame with detection boxes and vehicle telemetry logic.
         This is intentionally a no-op in headless environments because GUI windows
         are not supported by the installed OpenCV build.
+        :param frame: The current RGB image frame.
+        :type frame: numpy.ndarray
+        :param detected_objects: List of detected objects with class and distance.
+        :type detected_objects: list
+        :param color: color to show the danger level.
+        :type color: RGB tuple
+        :param text: text representing the danger level.
+        :type text: str
+        :param throttle: Current throttle value.
+        :type throttle: float
+        :param brake: Current brake value.
+        :type brake: float
+        :param steer: Current steer value.
+        :type steer: float
         """
         if not self.visualize:
             return
@@ -243,7 +257,6 @@ class ADASController:
                 (text_w, text_h), baseline = cv2.getTextSize(label, cv2.FONT_HERSHEY_SIMPLEX, 0.5, 1)
                 cv2.rectangle(annotated, (x1, y1 - text_h - baseline - 5), (x1 + text_w, y1), (0, 255, 0), -1)
                 cv2.putText(annotated, label, (x1, y1 - 5), cv2.FONT_HERSHEY_SIMPLEX, 0.5, (0, 0, 0), 1)
-
 
             self._draw_driving_decision(annotated, text, color, throttle, brake, steer)
 
